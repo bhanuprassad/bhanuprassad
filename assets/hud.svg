@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+  <rect width="1200" height="264" rx="12" fill="#0f1419"/>
+  <rect width="1200" height="42" rx="12" fill="#182029"/>
+  <rect y="30" width="1200" height="12" fill="#182029"/>
+  <circle cx="26" cy="21" r="6" fill="#e06c60"/>
+  <circle cx="48" cy="21" r="6" fill="#ffc659"/>
+  <circle cx="70" cy="21" r="6" fill="#38d5a3"/>
+  <text x="600" y="27" fill="#7d8b99" text-anchor="middle">bhanu@sre: ~/github</text>
+  <text x="28" y="78" fill="#38d5a3">bhanu@sre</text><text x="100" y="78" fill="#7d8b99">:</text><text x="108" y="78" fill="#5aa9e6">~/github</text><text x="176" y="78" fill="#7d8b99">$</text><text x="196" y="78" fill="#f5f4f0">cat now.txt</text>
+  <text x="28" y="112" fill="#ffc659">▸</text><text x="48" y="112" fill="#f5f4f0">shipping  </text><text x="144" y="112" fill="#38d5a3">r10-lights v0.1.1</text><text x="330" y="112" fill="#7d8b99">— Optional restore after login and sleep</text>
+  <text x="28" y="140" fill="#ffc659">▸</text><text x="48" y="140" fill="#f5f4f0">building  </text><text x="144" y="140" fill="#38d5a3">h2d</text><text x="330" y="140" fill="#7d8b99">— LAN CLI for a Bambu Lab H2D: slice with OrcaSlicer, upload, and start prints. Stdio MCP…</text>
+  <text x="28" y="168" fill="#ffc659">▸</text><text x="48" y="168" fill="#f5f4f0">toolkit   </text><text x="144" y="168" fill="#38d5a3">Rust · Linux</text><text x="330" y="168" fill="#7d8b99">— Quickshell · COSMIC · Omarchy · CLI · MCP</text>
+  <text x="28" y="196" fill="#ffc659">▸</text><text x="48" y="196" fill="#f5f4f0">off-clock </text><text x="144" y="196" fill="#38d5a3">cricket in the GTA</text><text x="330" y="196" fill="#7d8b99">— COSMIC applet · Omarchy bar widget · Omarchy patron</text>
+  <text x="28" y="224" fill="#ffc659">▸</text><text x="48" y="224" fill="#f5f4f0">stats     </text><text x="144" y="224" fill="#38d5a3">10 public repos</text><text x="330" y="224" fill="#7d8b99">— 29 stars earned across the Rust and Linux tools</text>
+  <text x="28" y="246" fill="#38d5a3">bhanu@sre</text><text x="100" y="246" fill="#7d8b99">:</text><text x="108" y="246" fill="#5aa9e6">~/github</text><text x="176" y="246" fill="#7d8b99">$</text><rect x="196" y="232" width="10" height="18" fill="#ffc659"/>
+</svg>
