@@ -61,9 +61,9 @@ I also support Omarchy as an [Omacom Foundation patron](https://omarchy.org/patr
 ### Latest releases
 
 <!-- NOW:START -->
+- **[omarchy-jump](https://github.com/bhanuprassad/omarchy-jump)** [`v0.3.0`](https://github.com/bhanuprassad/omarchy-jump/releases/tag/v0.3.0) — omarchy-jump v0.3.0 _(Dec 2026)_
 - **[r10-lights](https://github.com/bhanuprassad/r10-lights)** [`v0.1.1`](https://github.com/bhanuprassad/r10-lights/releases/tag/v0.1.1) — Optional restore after login and sleep _(Dec 2026)_
 - **[lifefetch](https://github.com/bhanuprassad/lifefetch)** [`v0.2.5`](https://github.com/bhanuprassad/lifefetch/releases/tag/v0.2.5) — lifefetch v0.2.5 _(Dec 2026)_
-- **[omarchy-jump](https://github.com/bhanuprassad/omarchy-jump)** [`v0.2.0`](https://github.com/bhanuprassad/omarchy-jump/releases/tag/v0.2.0) — omarchy-jump v0.2.0 _(Aug 2026)_
 <!-- NOW:END -->
 
 ---
